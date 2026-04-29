@@ -1,6 +1,7 @@
 body {
     font-family: "Open Sans", sans-serif;
     background-color: #A100004D;
+    padding-bottom: 64px;
 }
 
 h1 {
@@ -43,9 +44,31 @@ ol, ul {
     object-fit: cover;
 }
 
-.recipe-content {
+.serving-box {
+    width: 1184px;
+    height: 516px;
+}
+
+.bottom-image-left {
+    float: left;
+}
+
+.bottom-image-right {
+    float: right;
+}
+
+.recipe-box {
     background-color: white;
     width: 1280px;
     margin: 0 auto;
     border: 1px solid white;
+}
+
+.recipe-content {
+    padding: 48px 48px 64px 48px;
+}
+
+.recipe-description {
+    background-color: #EBEBEB;
+    padding: 8px;
 }
