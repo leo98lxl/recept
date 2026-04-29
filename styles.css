@@ -27,3 +27,25 @@ p {
 ol, ul {
     line-height: 32px;
 }
+
+.top-image {
+    width: 1280px;
+    max-width: 1280px;
+    height: 500px;
+    min-height: 500px;
+    object-fit: cover;
+}
+
+.bottom-image-left, .bottom-image-right {
+    width: 580px;
+    height: 467px;
+    min-width: 300px;
+    object-fit: cover;
+}
+
+.recipe-content {
+    background-color: white;
+    width: 1280px;
+    margin: 0 auto;
+    border: 1px solid white;
+}
