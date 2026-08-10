@@ -17,7 +17,7 @@ The goal with the assignment was:
 ## What I've learned
 - Using VS Code, Git repositories and GitHub for the first time.
 - Using commits to save and track progress. In retrospective, I should have had the commit messages in English for consistency.
-- My previous knowledge of HTML and CSS was dated at the time of making this in 2026. Further into the course, this recipe page got expanded with semantic HTML, more features and pages. Check it out: https://github.com/leo98lxl/recept_2.0
+- My previous knowledge of HTML and CSS was dated at the time of making this in 2026. Further into the course, this recipe page got expanded with semantic HTML, more features and pages. Check it out: [Pancake Recipe Page 2.0](https://github.com/leo98lxl/pancake-recipe-2.0)
 ---
 ## Author
 Created by Leo Leksell.
