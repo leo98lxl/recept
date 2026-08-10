@@ -16,6 +16,7 @@ The goal with the assignment was:
 - Occasional 403 error that refuses to load bottom images.
 ## What I've learned
 - Using VS Code, Git repositories and GitHub for the first time.
+- Using commits to save and track progress. In retrospective, I should have had the commit messages in English for consistency.
 - My previous knowledge of HTML and CSS was dated at the time of making this in 2026. There was a lot more to learn and this recipe page is a reminder of that!
 ---
 ## Author
